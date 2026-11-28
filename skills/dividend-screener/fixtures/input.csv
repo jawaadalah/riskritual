@@ -1,0 +1,4 @@
+ticker,price,annual_dividend,payout_ratio,years_growing
+AAA,100,4.0,0.5,5
+BBB,50,0.5,0.2,10
+CCC,20,3.0,1.4,2

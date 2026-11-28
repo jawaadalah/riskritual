@@ -1,0 +1,16 @@
+{
+  "disclaimer": "Educational only - not financial advice.",
+  "passed": [
+    {
+      "payout_ratio": 0.5,
+      "ticker": "AAA",
+      "years_growing": 5,
+      "yield_pct": 4.0
+    }
+  ],
+  "rejected": [
+    "BBB",
+    "CCC"
+  ],
+  "skill": "dividend-screener"
+}
