@@ -1,0 +1,9 @@
+{
+  "a": "AAA",
+  "b": "BBB",
+  "concentration_warning": true,
+  "correlation": 1.0,
+  "disclaimer": "Educational only - not financial advice.",
+  "points": 5,
+  "skill": "portfolio-correlation"
+}
