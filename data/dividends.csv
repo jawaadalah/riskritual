@@ -1,0 +1,6 @@
+ticker,price,annual_dividend,payout_ratio,years_growing
+BBCA.JK,9875.0,310.0,0.48,6
+TLKM.JK,3280.0,178.0,0.72,3
+AAPL,232.4,1.04,0.16,12
+MSFT,428.1,3.32,0.25,19
+XYZ,18.5,2.4,1.35,0
