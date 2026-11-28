@@ -1,0 +1,14 @@
+{
+  "breakout": true,
+  "disclaimer": "Educational only - not financial advice.",
+  "last_close": 108.0,
+  "plan": {
+    "entry": 108.0,
+    "risk_per_unit": 10.0,
+    "stop": 98.0,
+    "target": 128.0
+  },
+  "prior_high": 105.0,
+  "skill": "breakout-planner",
+  "ticker": "AAA"
+}
