@@ -1,0 +1,14 @@
+{
+  "above_sma": 2,
+  "breadth_pct": 66.6667,
+  "date": "2026-01-07",
+  "disclaimer": "Educational only - not financial advice.",
+  "per_ticker": {
+    "AAA": true,
+    "BBB": false,
+    "CCC": true
+  },
+  "period": 3,
+  "skill": "market-breadth",
+  "tickers": 3
+}
