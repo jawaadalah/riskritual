@@ -1,0 +1,16 @@
+{
+  "data": "csv",
+  "disclaimer": "Educational only - not financial advice.",
+  "gates": [
+    "drawdown-circuit-breaker"
+  ],
+  "goal": "daily-check",
+  "skill": "navigator",
+  "skills": [
+    "market-breadth",
+    "uptrend-analyzer",
+    "drawdown-circuit-breaker",
+    "exposure-coach"
+  ],
+  "workflow": "daily-market-check"
+}
