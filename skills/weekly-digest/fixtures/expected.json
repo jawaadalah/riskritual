@@ -1,0 +1,10 @@
+{
+  "best_r": 1.5,
+  "disclaimer": "Educational only - not financial advice.",
+  "net_r": 0.5,
+  "skill": "weekly-digest",
+  "trades": 2,
+  "win_rate_pct": 50.0,
+  "window": "2026-01-05..2026-01-11",
+  "worst_r": -1.0
+}
