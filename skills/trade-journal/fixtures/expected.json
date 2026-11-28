@@ -1,0 +1,12 @@
+{
+  "date_from": "2026-01-05",
+  "date_to": "2026-01-07",
+  "disclaimer": "Educational only - not financial advice.",
+  "skill": "trade-journal",
+  "tickers": [
+    "AAA",
+    "BBB.JK"
+  ],
+  "total_r": 0.5,
+  "trades": 2
+}
