@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "generated_by": "verify.py",
+  "skills": [
+    {
+      "id": "dividend-screener",
+      "area": "Dividend",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Screens a local dividend CSV by yield, payout-ratio safety and years of dividend growth. A huge yield with an unsafe payout ratio is rejected, not celebrated.",
+      "workflows": [
+        "weekly-portfolio-review"
+      ]
+    },
+    {
+      "id": "exposure-coach",
+      "area": "Market Regime",
+      "tier": "Verified",
+      "data_needs": "json",
+      "description": "Turns breadth and drawdown numbers into an exposure posture (FULL / CAUTIOUS / REDUCE_ONLY / NO_NEW_RISK) with a maximum exposure cap, for human review - never an order.",
+      "workflows": [
+        "daily-market-check"
+      ]
+    },
+    {
+      "id": "market-breadth",
+      "area": "Market Regime",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Measures what share of tickers in a combined local price CSV trade above their moving average, so market health is a number, not a feeling.",
+      "workflows": [
+        "daily-market-check"
+      ]
+    },
+    {
+      "id": "uptrend-analyzer",
+      "area": "Market Regime",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Classifies one ticker's trend from a local OHLCV CSV: close vs fast vs slow moving average, with a 0-3 participation score.",
+      "workflows": [
+        "daily-market-check"
+      ]
+    },
+    {
+      "id": "navigator",
+      "area": "Meta",
+      "tier": "Verified",
+      "data_needs": "json",
+      "description": "Deterministic goal-to-workflow recommender: give it a goal and your data situation, it names the workflow, the exact skills and the decision gates. No LLM involved.",
+      "workflows": []
+    },
+    {
+      "id": "skill-validator",
+      "area": "Meta",
+      "tier": "Verified",
+      "data_needs": "none",
+      "description": "Checks a SKILL.md file for the required frontmatter fields and safety sections, so a growing pack stays structurally honest.",
+      "workflows": []
+    },
+    {
+      "id": "portfolio-correlation",
+      "area": "Portfolio",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Correlation of daily returns between two tickers in a combined local price CSV, with a concentration warning above 0.8. Two 'different' stocks that move as one are one risk.",
+      "workflows": [
+        "weekly-portfolio-review"
+      ]
+    },
+    {
+      "id": "drawdown-circuit-breaker",
+      "area": "Risk Gates",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Reads a local equity-curve CSV and returns a deterministic GO / HOLD / STOP gate state from the current drawdown, with the reason written out.",
+      "workflows": [
+        "daily-market-check"
+      ]
+    },
+    {
+      "id": "position-sizer",
+      "area": "Risk Gates",
+      "tier": "Verified",
+      "data_needs": "json",
+      "description": "Pure calculation: account size, risk percent, entry and stop in - whole shares and true risk percent out. No I/O beyond the input JSON.",
+      "workflows": []
+    },
+    {
+      "id": "pre-trade-discipline-gate",
+      "area": "Risk Gates",
+      "tier": "Verified",
+      "data_needs": "json",
+      "description": "Checks a trade plan JSON against checklist.json rules and returns GO or BLOCKED with every failed rule named. No plan passes on a promise.",
+      "workflows": []
+    },
+    {
+      "id": "checklist-audit",
+      "area": "Trade Memory",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Audits journal compliance: what share of trades actually followed the checklist, and how trades split across gate states. Discipline, measured.",
+      "workflows": [
+        "trade-memory-loop"
+      ]
+    },
+    {
+      "id": "trade-journal",
+      "area": "Trade Memory",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Validates and summarises a local trade journal CSV: trade count, tickers, date range and total R. The journal is the product's memory - everything else reads from it.",
+      "workflows": [
+        "trade-memory-loop",
+        "weekly-portfolio-review"
+      ]
+    },
+    {
+      "id": "trade-postmortem",
+      "area": "Trade Memory",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Deterministic journal statistics: win rate, expectancy in R, and the same numbers split by checklist compliance. The full proposal-generating engine lives in the root postmortem.py.",
+      "workflows": [
+        "trade-memory-loop"
+      ]
+    },
+    {
+      "id": "weekly-digest",
+      "area": "Trade Memory",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Summarises the last N days of a local journal: trades, win rate, net R, best and worst trade. A five-minute weekly review ritual.",
+      "workflows": [
+        "weekly-portfolio-review"
+      ]
+    },
+    {
+      "id": "breakout-planner",
+      "area": "Trade Planning",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "Detects a close above the prior lookback high in a local OHLCV CSV and drafts an entry / stop / 2R-target plan for human review.",
+      "workflows": []
+    },
+    {
+      "id": "swing-screener",
+      "area": "Trade Planning",
+      "tier": "Verified",
+      "data_needs": "csv",
+      "description": "A simplified volatility-contraction check on a local OHLCV CSV: is the recent range shrinking versus the prior range while price sits near its highs?",
+      "workflows": []
+    }
+  ]
+}

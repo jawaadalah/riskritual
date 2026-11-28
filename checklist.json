@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "c1",
+      "key": "has_stop",
+      "text": "Stop-loss price is written down before entry."
+    },
+    {
+      "id": "c2",
+      "key": "position_sized",
+      "text": "Position size computed with the position sizer (risk <= 1% of account)."
+    },
+    {
+      "id": "c3",
+      "key": "gate_go",
+      "text": "Circuit-breaker gate state is GO at entry time."
+    },
+    {
+      "id": "c4",
+      "key": "thesis_written",
+      "text": "One-sentence thesis and exit plan are written before entry."
+    }
+  ]
+}
