@@ -1,0 +1,9 @@
+{
+  "actual_risk_pct": 1.0,
+  "disclaimer": "Educational only - not financial advice.",
+  "per_unit_risk": 2.5,
+  "position_value": 20000.0,
+  "risk_amount": 1000.0,
+  "shares": 400,
+  "skill": "position-sizer"
+}
