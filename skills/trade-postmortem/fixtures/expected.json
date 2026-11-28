@@ -1,0 +1,21 @@
+{
+  "by_checklist": {
+    "no": {
+      "expectancy_r": -1.0,
+      "trades": 2,
+      "win_rate_pct": 0.0
+    },
+    "yes": {
+      "expectancy_r": 1.0,
+      "trades": 2,
+      "win_rate_pct": 100.0
+    }
+  },
+  "disclaimer": "Educational only - not financial advice.",
+  "overall": {
+    "expectancy_r": 0.0,
+    "trades": 4,
+    "win_rate_pct": 50.0
+  },
+  "skill": "trade-postmortem"
+}

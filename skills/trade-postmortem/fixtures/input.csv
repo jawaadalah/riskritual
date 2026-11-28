@@ -1,0 +1,5 @@
+id,date,ticker,pattern,entry,exit,qty,r_multiple,pnl,checklist_ok,gate_state
+T1,2026-01-05,AAA,breakout,10,12,10,1.5,30,yes,GO
+T2,2026-01-07,AAA,breakout,10,9,10,-1.0,-10,no,GO
+T3,2026-01-09,BBB,pullback,20,22,10,0.5,10,yes,GO
+T4,2026-01-11,BBB,pullback,20,18,10,-1.0,-20,no,HOLD
