@@ -1,0 +1,1 @@
+{"argv": ["fixtures/input.csv", "--ticker", "AAA", "--fast", "3", "--slow", "5"]}
