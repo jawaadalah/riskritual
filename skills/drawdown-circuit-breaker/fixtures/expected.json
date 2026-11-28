@@ -1,0 +1,9 @@
+{
+  "current_drawdown_pct": 12.963,
+  "disclaimer": "Educational only - not financial advice.",
+  "last_equity": 940.0,
+  "max_drawdown_pct": 12.963,
+  "reason": "Current drawdown 12.96% reached the 10% stop line.",
+  "skill": "drawdown-circuit-breaker",
+  "state": "STOP"
+}
