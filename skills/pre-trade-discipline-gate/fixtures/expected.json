@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "id": "c1",
+      "key": "has_stop",
+      "pass": true
+    },
+    {
+      "id": "c2",
+      "key": "position_sized",
+      "pass": true
+    },
+    {
+      "id": "c3",
+      "key": "gate_go",
+      "pass": true
+    },
+    {
+      "id": "c4",
+      "key": "thesis_written",
+      "pass": false
+    }
+  ],
+  "disclaimer": "Educational only - not financial advice.",
+  "failed": [
+    "c4"
+  ],
+  "skill": "pre-trade-discipline-gate",
+  "ticker": "AAA",
+  "verdict": "BLOCKED"
+}

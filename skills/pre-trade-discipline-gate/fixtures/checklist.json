@@ -1,0 +1,1 @@
+{"version": 1, "rules": [{"id": "c1", "key": "has_stop", "text": "Stop written."}, {"id": "c2", "key": "position_sized", "text": "Sized."}, {"id": "c3", "key": "gate_go", "text": "Gate GO."}, {"id": "c4", "key": "thesis_written", "text": "Thesis written."}]}
