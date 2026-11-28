@@ -1,0 +1,11 @@
+{
+  "by_gate_state": {
+    "GO": 2,
+    "HOLD": 1
+  },
+  "compliance_pct": 66.6667,
+  "disclaimer": "Educational only - not financial advice.",
+  "skill": "checklist-audit",
+  "trades": 3,
+  "trades_without_checklist": 1
+}
